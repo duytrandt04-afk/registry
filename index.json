@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scripts": [
+    {
+      "id": "session-greeting",
+      "author": "duytrandt04-afk",
+      "title": "Session start greeting",
+      "purpose": "Print a friendly greeting to stderr when a coding session starts.",
+      "event": "SessionStart",
+      "matcher": "",
+      "runtime": "node",
+      "tier": "community",
+      "sha256": "d79fafa485f6b0ed9ca08dd76b0d492431e2ccef031328414b5708aad5ddd30b",
+      "source": "scripts/duytrandt04-afk/session-greeting.js",
+      "published_at": ""
+    }
+  ]
+}
