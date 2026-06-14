@@ -2,19 +2,6 @@
   "schema_version": 1,
   "scripts": [
     {
-      "id": "argus-activate-local",
-      "author": "argus",
-      "title": "Argus liveness banner",
-      "purpose": "Argus liveness banner with event/session counts at session start.",
-      "event": "SessionStart",
-      "matcher": "",
-      "runtime": "node",
-      "tier": "community",
-      "sha256": "f25a0ba0499afa3da38c3830d454253052072c09c7e991a5966ce2a34b268728",
-      "source": "scripts/argus/argus-activate-local.js",
-      "published_at": ""
-    },
-    {
       "id": "block-dangerous",
       "author": "argus",
       "title": "Block dangerous commands",
